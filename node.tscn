@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://dnc8e7gnq1qpp"]
+
+[ext_resource type="Script" uid="uid://3gsrt4wj5yip" path="res://character_body_2d.gd" id="1_112p8"]
+[ext_resource type="Texture2D" uid="uid://7yopwn3u7xj5" path="res://Sprites/Inmate1.webp" id="2_e2u21"]
+[ext_resource type="Texture2D" uid="uid://b3wi771q7fpfj" path="res://Sprites/prison-fence-design-element-pack-c892914f48a2259779b9053afa26e68fe009f19f66cc016ec20fd11cd961e133.jpg" id="3_bss38"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tda05"]
+size = Vector2(1624, 1565)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qn3nj"]
+size = Vector2(5846, 1034)
+
+[node name="Node" type="Node"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+position = Vector2(-37, 1547)
+script = ExtResource("1_112p8")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(744, -769)
+scale = Vector2(38.80675, 33.35507)
+texture = ExtResource("2_e2u21")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(802, -772.5)
+shape = SubResource("RectangleShape2D_tda05")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(348, 2339)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(2539, -249.00005)
+scale = Vector2(24.053719, 6.400621)
+texture = ExtResource("3_bss38")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2537, -249)
+shape = SubResource("RectangleShape2D_qn3nj")
